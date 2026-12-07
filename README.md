@@ -4,7 +4,7 @@ JS/TS developer based in Budapest, Hungary. I build Telegram Mini Apps that real
 
 ## What I build
 
-- **MiniBazaar** — a Persian-language Telegram Mini App marketplace with real Telegram Stars and TON payments, a submission security layer (scam-pattern scanning, manual approval), developer self-service, and text reviews. Live: [minibazaar.netlify.app](https://minibazaar.netlify.app) · [@minibazaar_bot](https://t.me/minibazaar_bot/minibazaar)
+- **MiniBazaar** — a Persian-language Telegram Mini App marketplace with real Telegram Stars and TON payments, a submission security layer (scam-pattern scanning, manual approval), developer self-service, and text reviews. Live: [minibazaar.pages.dev](https://minibazaar.pages.dev) · [@minibazaar_bot](https://t.me/minibazaar_bot/minibazaar)
 - **Kalameh** — a daily word game on Telegram in 5 languages (Persian-first, with RTL support). Play: [@kalameh_game_bot](https://t.me/kalameh_game_bot/kalameh)
 - **Admin Tools** — an 8-language group-management toolkit for Telegram: giveaways, polls/quizzes, event RSVP, anti-spam, and more, with a Stars-paid Pro tier. Try: [@grouptoolkitbot](https://t.me/grouptoolkitbot/admintools)
 - **FiberTill** — a point-of-sale demo on the Fiber Network (CKB payment channels), built for the Fiber hackathon: [github.com/mohammad-modares/fiber-till](https://github.com/mohammad-modares/fiber-till)
